@@ -12,26 +12,37 @@ Projeto final da Residência Porto Digital – SENAC – 3º Período – Capgem
 
 ## Sumário
 
-- [Equipe](#equipe)
-- [Sobre o projeto](#sobre-o-projeto)
-- [Tecnologias](#tecnologias)
-- [Como executar localmente](#como-executar-localmente)
-- [Documentação da API](#documentação-da-api)
-- [Regras de negócio](#regras-de-negócio)
-- [Arquitetura](#arquitetura)
-- [Integração com o frontend](#integração-com-o-frontend)
-- [Testes realizados](#testes-realizados)
-- [Limitações conhecidas](#limitações-conhecidas)
-- [Referências](#referências)
-
+- [CapShopp — Backend](#capshopp--backend)
+  - [Sumário](#sumário)
+  - [Equipe](#equipe)
+  - [Sobre o projeto](#sobre-o-projeto)
+    - [Perfis](#perfis)
+  - [Tecnologias](#tecnologias)
+  - [Como executar localmente](#como-executar-localmente)
+    - [Pré-requisitos](#pré-requisitos)
+    - [Passo a passo](#passo-a-passo)
+    - [Banco de dados e seed](#banco-de-dados-e-seed)
+    - [Dados de demonstração (seed)](#dados-de-demonstração-seed)
+  - [Documentação da API](#documentação-da-api)
+    - [Endpoints](#endpoints)
+    - [Exemplos](#exemplos)
+  - [Regras de negócio](#regras-de-negócio)
+  - [Arquitetura](#arquitetura)
+    - [Estrutura do repositório](#estrutura-do-repositório)
+  - [Integração com o frontend](#integração-com-o-frontend)
+  - [Testes realizados](#testes-realizados)
+  - [Limitações conhecidas](#limitações-conhecidas)
+  - [Referências](#referências)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
 ## Equipe
 
 | Integrante | Responsabilidade |
 |---|---|
 | [Edson Aguiar](https://github.com/EdsonAguiar888) | Desenvolvimento do backend |
 | Jose Paulo | Desenvolvimento do backend |
-
-O frontend foi desenvolvido por Igor Barbosa, Evencio Neto e Mayara Almeida (ver README do repositório do frontend).
+| Igor Barbosa| Desenvolvimento do frontend |
+| Evencio Neto | Desenvolvimento do frontend |
+| Mayara Almeida | Desenvolvimento do frontend |
 
 ## Sobre o projeto
 
