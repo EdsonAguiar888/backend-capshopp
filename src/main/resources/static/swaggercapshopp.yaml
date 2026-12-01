@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  title: CapShopp API
+  title: API CapShopp
   version: 1.0.0
   description: |
     Documentacao REST do backend didatico CapShopp, baseada nos controllers,
